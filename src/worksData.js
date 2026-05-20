@@ -1,0 +1,51 @@
+/** Данные портфолио: замените `src` на свои mp4 в `assets/videos/` */
+export const WORKS = [
+  {
+    title: 'Urban Pulse',
+    desc: 'Fashion · уличная мода · 24 кадра',
+    cat: 'Fashion',
+    poster: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80',
+    src: 'https://assets.mixkit.co/videos/preview/mixkit-girl-in-neon-sign-1232-large.mp4',
+    aspect: 'portrait',
+  },
+  {
+    title: 'Fresh Table',
+    desc: 'Food · ресторан · макро на iPhone',
+    cat: 'Food',
+    poster: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80',
+    src: 'https://assets.mixkit.co/videos/preview/mixkit-food-being-served-on-a-plate-43966-large.mp4',
+    aspect: 'portrait',
+  },
+  {
+    title: 'Minimal Object',
+    desc: 'Brand · каталог · e-commerce',
+    cat: 'Brand',
+    poster: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80',
+    src: 'https://assets.mixkit.co/videos/preview/mixkit-smartwatch-on-a-wooden-table-43991-large.mp4',
+    aspect: 'portrait',
+  },
+  {
+    title: 'Golden Hour',
+    desc: 'Lifestyle · портрет · естественный свет',
+    cat: 'Lifestyle',
+    poster: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=80',
+    src: 'https://assets.mixkit.co/videos/preview/mixkit-woman-smiling-at-the-camera-4059-large.mp4',
+    aspect: 'portrait',
+  },
+  {
+    title: 'Motion Stories',
+    desc: 'Reels · вертикальное видео · TikTok',
+    cat: 'Reels',
+    poster: 'https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800&q=80',
+    src: 'https://assets.mixkit.co/videos/preview/mixkit-hands-holding-a-smartphone-with-social-media-icons-34508-large.mp4',
+    aspect: 'portrait',
+  },
+  {
+    title: 'Horizon Line',
+    desc: 'Travel · пейзаж · mobilography',
+    cat: 'Travel',
+    poster: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80',
+    src: 'https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-mountain-range-at-sunset-4153-large.mp4',
+    aspect: 'landscape',
+  },
+];

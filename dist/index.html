@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Портфолио мобилографа — съёмка на смартфон, реклама, lifestyle, бренды" />
+    <title>MOBIL · Мобилограф</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body:not(.is-ready) main,
+      body:not(.is-ready) .header,
+      body:not(.is-ready) .mobile-menu,
+      body:not(.is-ready) .scrollbar,
+      body:not(.is-ready) .footer {
+        visibility: hidden;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-B1FHySNW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CQGG-kYD.css">
+  </head>
+  <body>
+    <div class="loader" data-loader role="alert" aria-live="polite" aria-busy="true">
+      <div class="loader__inner">
+        <div class="loader__rings" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="loader__brand">
+          <span class="loader__mark">◉</span>
+          <span class="loader__name">MOBIL</span>
+        </div>
+        <p class="loader__tag">Мобилограф</p>
+        <div class="loader__progress">
+          <div class="loader__progress-track">
+            <div class="loader__progress-fill" data-loader-fill></div>
+          </div>
+          <span class="loader__percent" data-loader-percent>0</span>
+        </div>
+        <p class="loader__words" aria-hidden="true">
+          <span>свет</span> · <span>кадр</span> · <span>цвет</span> · <span>история</span> ·
+          <span>motion</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="page-bg" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <aside class="scrollbar" data-scrollbar aria-hidden="true">
+      <div class="scrollbar__glow" data-scrollbar-glow></div>
+      <span class="scrollbar__percent" data-scrollbar-percent>0</span>
+      <span class="scrollbar__percent-sign">%</span>
+      <div class="scrollbar__track" data-scrollbar-track>
+        <div class="scrollbar__fill" data-scrollbar-fill></div>
+        <div class="scrollbar__thumb" data-scrollbar-thumb>
+          <span class="scrollbar__thumb-dot"></span>
+        </div>
+      </div>
+    </aside>
+
+    <header class="header" data-header>
+      <a href="#hero" class="logo" data-magnetic>
+        <span class="logo__mark">◉</span>
+        <span class="logo__text">MOBIL</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#works" class="nav__link" data-nav>Работы</a>
+        <a href="#about" class="nav__link" data-nav>Обо мне</a>
+        <a href="#process" class="nav__link" data-nav>Этапы</a>
+        <a href="#tools" class="nav__link" data-nav>Софт</a>
+        <a href="#contact" class="nav__link" data-nav>Контакт</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Меню" data-burger>
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+      <nav>
+        <a href="#works" data-mobile-link>Работы</a>
+        <a href="#about" data-mobile-link>Обо мне</a>
+        <a href="#process" data-mobile-link>Этапы</a>
+        <a href="#tools" data-mobile-link>Софт</a>
+        <a href="#contact" data-mobile-link>Контакт</a>
+      </nav>
+    </div>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero" class="section hero" data-section>
+        <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__phone" data-hero-phone aria-hidden="true">
+          <div class="hero__phone-glow" aria-hidden="true"></div>
+          <div class="hero__phone-rings" aria-hidden="true"></div>
+        </div>
+        <div class="hero__content">
+          <p class="hero__eyebrow" data-split>Мобилография · Смартфон как инструмент</p>
+          <h1 class="hero__title">
+            <span class="hero__line" data-split-line>Снимаю</span>
+            <span class="hero__line hero__line--accent" data-split-line>моменты</span>
+            <span class="hero__line" data-split-line>в движении</span>
+          </h1>
+          <p class="hero__desc" data-fade>
+            Реклама, lifestyle, еда, мода и бренды — кинематографичный кадр без тяжёлой камеры.
+          </p>
+          <div class="hero__actions" data-fade>
+            <a href="#works" class="btn btn--primary" data-magnetic>
+              <span>Смотреть работы</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost" data-magnetic>Обсудить съёмку</a>
+          </div>
+        </div>
+        <div class="hero__scroll" data-scroll-hint>
+          <span>Scroll</span>
+          <div class="hero__scroll-line"></div>
+        </div>
+        <div class="hero__stats" data-stats>
+          <div class="stat">
+            <span class="stat__num" data-count="120">0</span>
+            <span class="stat__label">проектов</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num" data-count="48">0</span>
+            <span class="stat__label">брендов</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num" data-count="6">0</span>
+            <span class="stat__label">лет опыта</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <section class="marquee-wrap" aria-hidden="true">
+        <div class="marquee" data-marquee>
+          <span>iPhone Pro · RAW · Lightroom · Reels · Stories · UGC · </span>
+          <span>iPhone Pro · RAW · Lightroom · Reels · Stories · UGC · </span>
+        </div>
+      </section>
+
+      <div class="chapter-divider" aria-hidden="true"><span>01 · Портфолио</span></div>
+
+      <!-- WORKS -->
+      <section id="works" class="section works" data-section>
+        <div class="section__head">
+          <span class="section__tag" data-reveal>01 — Портфолио</span>
+          <h2 class="section__title" data-reveal>
+            Избранные <em>работы</em>
+          </h2>
+          <p class="section__sub" data-reveal>
+            Листайте горизонтально — нажмите на карточку, чтобы открыть видео в кастомном плеере.
+          </p>
+        </div>
+
+        <div class="works__track-wrap" data-works-pin>
+          <div class="works__track" data-works-track>
+            <article class="work-card" data-work-card data-category="fashion">
+              <div class="work-card__inner" data-work-open="0" role="button" tabindex="0" aria-label="Смотреть Urban Pulse">
+                <video class="work-card__preview" muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80">
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-girl-in-neon-sign-1232-large.mp4" type="video/mp4" />
+                </video>
+                <span class="work-card__play" aria-hidden="true"></span>
+                <div class="work-card__overlay">
+                  <span class="work-card__cat">Fashion</span>
+                  <h3>Urban Pulse</h3>
+                  <p>Уличная мода · 24 кадра</p>
+                  <span class="work-card__btn">Смотреть</span>
+                </div>
+              </div>
+            </article>
+            <article class="work-card" data-work-card data-category="food">
+              <div class="work-card__inner" data-work-open="1" role="button" tabindex="0" aria-label="Смотреть Fresh Table">
+                <video class="work-card__preview" muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80">
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-food-being-served-on-a-plate-43966-large.mp4" type="video/mp4" />
+                </video>
+                <span class="work-card__play" aria-hidden="true"></span>
+                <div class="work-card__overlay">
+                  <span class="work-card__cat">Food</span>
+                  <h3>Fresh Table</h3>
+                  <p>Ресторан · макро на iPhone</p>
+                  <span class="work-card__btn">Смотреть</span>
+                </div>
+              </div>
+            </article>
+            <article class="work-card" data-work-card data-category="brand">
+              <div class="work-card__inner" data-work-open="2" role="button" tabindex="0" aria-label="Смотреть Minimal Object">
+                <video class="work-card__preview" muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80">
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-smartwatch-on-a-wooden-table-43991-large.mp4" type="video/mp4" />
+                </video>
+                <span class="work-card__play" aria-hidden="true"></span>
+                <div class="work-card__overlay">
+                  <span class="work-card__cat">Brand</span>
+                  <h3>Minimal Object</h3>
+                  <p>Каталог · e-commerce</p>
+                  <span class="work-card__btn">Смотреть</span>
+                </div>
+              </div>
+            </article>
+            <article class="work-card" data-work-card data-category="lifestyle">
+              <div class="work-card__inner" data-work-open="3" role="button" tabindex="0" aria-label="Смотреть Golden Hour">
+                <video class="work-card__preview" muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=80">
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-smiling-at-the-camera-4059-large.mp4" type="video/mp4" />
+                </video>
+                <span class="work-card__play" aria-hidden="true"></span>
+                <div class="work-card__overlay">
+                  <span class="work-card__cat">Lifestyle</span>
+                  <h3>Golden Hour</h3>
+                  <p>Портрет · естественный свет</p>
+                  <span class="work-card__btn">Смотреть</span>
+                </div>
+              </div>
+            </article>
+            <article class="work-card" data-work-card data-category="reels">
+              <div class="work-card__inner" data-work-open="4" role="button" tabindex="0" aria-label="Смотреть Motion Stories">
+                <video class="work-card__preview" muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800&q=80">
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-holding-a-smartphone-with-social-media-icons-34508-large.mp4" type="video/mp4" />
+                </video>
+                <span class="work-card__play" aria-hidden="true"></span>
+                <div class="work-card__overlay">
+                  <span class="work-card__cat">Reels</span>
+                  <h3>Motion Stories</h3>
+                  <p>Вертикальное видео · TikTok</p>
+                  <span class="work-card__btn">Смотреть</span>
+                </div>
+              </div>
+            </article>
+            <article class="work-card" data-work-card data-category="travel">
+              <div class="work-card__inner" data-work-open="5" role="button" tabindex="0" aria-label="Смотреть Horizon Line">
+                <video class="work-card__preview" muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80">
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-mountain-range-at-sunset-4153-large.mp4" type="video/mp4" />
+                </video>
+                <span class="work-card__play" aria-hidden="true"></span>
+                <div class="work-card__overlay">
+                  <span class="work-card__cat">Travel</span>
+                  <h3>Horizon Line</h3>
+                  <p>Путешествия · дрон-альт</p>
+                  <span class="work-card__btn">Смотреть</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="works__progress">
+            <div class="works__progress-bar" data-works-progress></div>
+          </div>
+        </div>
+
+        <div class="works__filters" data-filters>
+          <button type="button" class="filter active" data-filter="all">Все</button>
+          <button type="button" class="filter" data-filter="fashion">Fashion</button>
+          <button type="button" class="filter" data-filter="food">Food</button>
+          <button type="button" class="filter" data-filter="brand">Brand</button>
+          <button type="button" class="filter" data-filter="lifestyle">Lifestyle</button>
+          <button type="button" class="filter" data-filter="reels">Reels</button>
+          <button type="button" class="filter" data-filter="travel">Travel</button>
+        </div>
+      </section>
+
+      <div class="chapter-divider" aria-hidden="true"><span>02 · Обо мне</span></div>
+
+      <!-- ABOUT -->
+      <section id="about" class="section about" data-section>
+        <header class="about__intro">
+          <span class="section__tag" data-about-item>02 — Обо мне</span>
+          <h2 class="section__title" data-about-item>
+            Смирнова <em>Ирина</em>
+          </h2>
+          <p class="about__tagline" data-about-item>Мобилограф · владелец студии MOBIL</p>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__visual" data-about-visual>
+            <canvas id="about-canvas" class="about__canvas" aria-hidden="true"></canvas>
+            <div class="about__frame" data-about-tilt>
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=640&q=80"
+                alt="Ирина Смирнова — мобилограф"
+                loading="lazy"
+              />
+              <div class="about__frame-glow"></div>
+            </div>
+            <div class="about__orbit-ring" aria-hidden="true"></div>
+            <div class="about__badges" aria-hidden="true">
+              <span class="about__badge" data-about-badge>48MP</span>
+              <span class="about__badge" data-about-badge>ProRAW</span>
+              <span class="about__badge" data-about-badge>4K</span>
+            </div>
+          </div>
+          <article class="about__panel">
+            <div class="about__panel-block" data-about-item>
+              <p class="about__label">О студии</p>
+              <p class="about__bio">
+                Создаю визуальный контент на смартфон уровня профессиональной камеры: от идеи и съёмки
+                до цвета и монтажа. Работаю с брендами, ресторанами и экспертами — снимаю так, чтобы
+                кадр продавал продукт и историю.
+              </p>
+              <ul class="about__stats">
+                <li>
+                  <span class="about__stat-value">6+</span>
+                  <span class="about__stat-label">лет опыта</span>
+                </li>
+                <li>
+                  <span class="about__stat-value">150+</span>
+                  <span class="about__stat-label">проектов</span>
+                </li>
+                <li>
+                  <span class="about__stat-value">48</span>
+                  <span class="about__stat-label">часов на пакет</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="about__panel-divider" aria-hidden="true"></div>
+
+            <div class="about__panel-block" data-about-item>
+              <p class="about__label">Навыки</p>
+              <ul class="about__skills" data-skills>
+                <li data-skill>Цветокоррекция & grading</li>
+                <li data-skill>Свет и композиция</li>
+                <li data-skill>Reels & Shorts</li>
+                <li data-skill>UGC для брендов</li>
+                <li data-skill>Каталожная съёмка</li>
+                <li data-skill>Ретушь mobile-first</li>
+                <li data-skill>Сторителлинг в кадре</li>
+                <li data-skill>Монтаж CapCut / Premiere</li>
+              </ul>
+            </div>
+
+            <a href="#process" class="about__cta" data-about-item data-magnetic>
+              <span class="about__cta-icon" aria-hidden="true">◎</span>
+              <span class="about__cta-text">
+                <strong>Этапы работы</strong>
+                <span>6 шагов — от брифа до готового контента</span>
+              </span>
+              <span class="about__cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <div class="chapter-divider" aria-hidden="true"><span>03 · Этапы работы</span></div>
+
+      <!-- PROCESS -->
+      <section id="process" class="section process" data-section>
+        <header class="process__header section__head section__head--center">
+          <span class="section__tag" data-reveal>03 — Процесс</span>
+          <h2 class="section__title" data-reveal>Этапы <em>работы</em></h2>
+          <p class="section__sub section__sub--center" data-reveal>
+            От брифа до готового контента — понятный путь проекта без сюрпризов
+          </p>
+        </header>
+
+        <div class="process__stage" data-process-stage>
+          <canvas id="process-canvas" class="process__canvas" aria-hidden="true"></canvas>
+          <div class="process__body" data-process-body>
+            <svg class="process__timeline-svg" data-process-svg aria-hidden="true">
+              <defs>
+                <linearGradient id="process-path-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ff4d6d" />
+                  <stop offset="22%" stop-color="#ff9f43" />
+                  <stop offset="50%" stop-color="#7b61ff" />
+                  <stop offset="72%" stop-color="#31a8ff" />
+                  <stop offset="100%" stop-color="#00f2ea" />
+                </linearGradient>
+              </defs>
+              <path class="process__path-track" data-process-path-track fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="2" stroke-linecap="round" />
+              <path class="process__path-fill" data-process-path-fill fill="none" stroke="url(#process-path-gradient)" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+            <ol class="process__list" data-process></ol>
+          </div>
+        </div>
+        <p class="process__note" data-process-note>
+          Готовы начать? Напишите в <a href="#contact">форме</a> — обсудим задачу и сроки на бесплатной консультации.
+        </p>
+      </section>
+
+      <div class="chapter-divider" aria-hidden="true"><span>04 · Софт и монтаж</span></div>
+
+      <!-- TOOLS -->
+      <section id="tools" class="section tools" data-section>
+        <div class="section__head">
+          <span class="section__tag" data-reveal>04 — Инструменты</span>
+          <h2 class="section__title" data-reveal>
+            Софт и <em>монтаж</em>
+          </h2>
+          <p class="section__sub" data-reveal>
+            Листайте горизонтально — стек для Reels, цвета и экспорта в 4K, с 3D-наклоном карточек.
+          </p>
+        </div>
+
+        <div class="tools__track-wrap" data-tools-pin>
+          <div class="tools__track" data-tools-track></div>
+          <div class="tools__progress">
+            <div class="tools__progress-bar" data-tools-progress></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="chapter-divider" aria-hidden="true"><span>05 · Контакт</span></div>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section contact" data-section>
+        <div class="contact__grid">
+          <div class="contact__info">
+            <span class="section__tag" data-reveal>05 — Контакт</span>
+            <h2 class="section__title" data-reveal>
+              Давайте <em>снимем</em>
+            </h2>
+            <p class="contact__p" data-reveal>
+              Опишите задачу — отвечу в течение 24 часов с идеей, сроками и сметой.
+            </p>
+            <ul class="contact__links" data-reveal>
+              <li>
+                <a href="mailto:hello@mobil.studio" data-magnetic>hello@mobil.studio</a>
+              </li>
+              <li>
+                <a href="https://t.me/" target="_blank" rel="noopener" data-magnetic>Telegram</a>
+              </li>
+              <li>
+                <a href="https://instagram.com/" target="_blank" rel="noopener" data-magnetic>Instagram</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form" data-contact-form novalidate>
+            <div class="form-group" data-form-field>
+              <input type="text" id="name" name="name" required autocomplete="name" />
+              <label for="name">Ваше имя</label>
+              <span class="form-line"></span>
+            </div>
+            <div class="form-group" data-form-field>
+              <input type="email" id="email" name="email" required autocomplete="email" />
+              <label for="email">Email</label>
+              <span class="form-line"></span>
+            </div>
+            <div class="form-group form-group--select" data-form-field>
+              <span class="field-label" id="service-label">Тип съёмки</span>
+              <div
+                class="custom-select"
+                data-custom-select
+                data-placeholder="Выберите тип съёмки"
+              >
+                <select id="service" name="service" required class="custom-select__native" tabindex="-1">
+                  <option value="" disabled selected>Выберите тип съёмки</option>
+                  <option value="brand">Контент для бренда</option>
+                  <option value="food">Ресторан & Food</option>
+                  <option value="reels">Reels-пакет</option>
+                  <option value="personal">Личный бренд</option>
+                  <option value="other">Другое</option>
+                </select>
+                <button
+                  type="button"
+                  class="custom-select__trigger"
+                  data-select-trigger
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-labelledby="service-label"
+                  id="service-trigger"
+                >
+                  <span class="custom-select__value" data-select-value>Выберите тип съёмки</span>
+                  <span class="custom-select__icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                      <path d="M4.5 7 9 11.5 13.5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </button>
+                <div class="custom-select__panel" data-select-panel hidden>
+                  <ul class="custom-select__list" data-select-list role="listbox"></ul>
+                </div>
+              </div>
+            </div>
+            <div class="form-group form-group--area" data-form-field>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <label for="message">Расскажите о проекте</label>
+              <span class="form-line"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" data-submit>
+              <span class="btn__text">Отправить заявку</span>
+              <span class="btn__loader" aria-hidden="true"></span>
+            </button>
+            <p class="form-success" data-form-success hidden>
+              ✓ Заявка отправлена! Скоро свяжусь с вами.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 MOBIL · Смирнова Ирина</p>
+      <p class="footer__credit">Снято на смартфон · Сделано с анимацией</p>
+    </footer>
+
+    <!-- Custom video player -->
+    <div class="vplayer" data-vplayer hidden aria-hidden="true">
+      <div class="vplayer__backdrop" data-vplayer-close></div>
+      <div class="vplayer__shell" data-vplayer-shell>
+        <button type="button" class="vplayer__close" data-vplayer-close aria-label="Закрыть">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <div class="vplayer__layout">
+          <div class="vplayer__frame" data-vplayer-frame>
+            <video class="vplayer__video" data-vplayer-video playsinline preload="metadata"></video>
+            <div class="vplayer__loader" data-vplayer-loader aria-hidden="true"></div>
+            <button type="button" class="vplayer__big-play" data-vplayer-big-play aria-label="Воспроизвести">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <div class="vplayer__controls">
+              <button type="button" class="vplayer__btn" data-vplayer-play-pause aria-label="Воспроизвести" aria-pressed="false">
+                <svg class="vplayer__icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="vplayer__icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+              <span class="vplayer__time" data-vplayer-time-current>0:00</span>
+              <div class="vplayer__progress-wrap">
+                <div class="vplayer__progress-fill" data-vplayer-progress-fill></div>
+                <input type="range" class="vplayer__seek" data-vplayer-seek min="0" max="100" value="0" step="0.1" aria-label="Позиция" />
+              </div>
+              <span class="vplayer__time vplayer__time--dur" data-vplayer-time-duration>0:00</span>
+              <button type="button" class="vplayer__btn" data-vplayer-mute aria-label="Звук" aria-pressed="false">
+                <svg class="vplayer__icon-vol" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9H2v6h3l5 4V5L5 9zm12.5 3c0-1.77-1.02-3.29-2.5-4.03v8.06c1.48-.74 2.5-2.26 2.5-4.03zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" fill="currentColor"/></svg>
+                <svg class="vplayer__icon-muted" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9H2v6h3l5 4V5L5 9zm14 3.5l-6 6-1.41-1.41L15.59 15 12 11.41 8.41 15 7 13.59 10.59 10 7 6.41 8.41 5 12 8.59 15.59 5 17 6.41 13.41 10 17 13.59 18.59 12 14 7.41z" fill="currentColor"/></svg>
+              </button>
+              <input type="range" class="vplayer__volume" data-vplayer-volume min="0" max="1" step="0.05" value="0.85" aria-label="Громкость" />
+              <button type="button" class="vplayer__btn" data-vplayer-fullscreen aria-label="На весь экран">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+          <aside class="vplayer__meta">
+            <span class="vplayer__index" data-vplayer-index>01 / 06</span>
+            <span class="vplayer__cat" data-vplayer-cat>Reels</span>
+            <h2 class="vplayer__title" data-vplayer-title></h2>
+            <p class="vplayer__desc" data-vplayer-desc></p>
+            <div class="vplayer__nav">
+              <button type="button" class="vplayer__nav-btn" data-vplayer-prev>← Назад</button>
+              <button type="button" class="vplayer__nav-btn vplayer__nav-btn--accent" data-vplayer-next>Далее →</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
